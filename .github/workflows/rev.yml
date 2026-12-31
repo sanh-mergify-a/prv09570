@@ -1,0 +1,7 @@
+name: outsider-review
+on: [pull_request, pull_request_review, pull_request_review_comment]
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "OUTSIDER_RUN event=$GITHUB_EVENT_NAME actor=$GITHUB_ACTOR"
