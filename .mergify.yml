@@ -1,0 +1,14 @@
+pull_request_rules:
+  - name: thank the author
+    conditions:
+      - base = main
+      - label = go
+    actions:
+      review:
+        type: COMMENT
+        message: Thanks for the pull request
+  - name: dismiss
+    conditions:
+      - base = main
+    actions:
+      dismiss_reviews: {}
